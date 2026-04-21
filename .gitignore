@@ -1,4 +1,3 @@
-
 # Created by https://www.gitignore.io/api/unity
 # Edit at https://www.gitignore.io/?templates=unity
 
@@ -50,5 +49,7 @@ sysinfo.txt
 # Builds
 *.apk
 *.unitypackage
+
+Logs/*
 
 # End of https://www.gitignore.io/api/unity

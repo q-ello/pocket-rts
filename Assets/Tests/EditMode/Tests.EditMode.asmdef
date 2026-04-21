@@ -2,7 +2,9 @@
     "name": "Tests.EditMode",
     "rootNamespace": "",
     "references": [
-        "GUID:c7991b5b0ec909746a28221003fe0f73"
+        "GUID:51c751b8ba5f6a04c94b1d93a2a62b91",
+        "GUID:c7d6c46d48fe0aa4f93564ce8feca7a2",
+        "GUID:560b04d1a97f54a4e82edc0cbbb69285"
     ],
     "includePlatforms": [
         "Editor"
